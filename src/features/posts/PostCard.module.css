@@ -1,0 +1,28 @@
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.author {
+  color: #333;
+}
+
+.date {
+  color: #888;
+  font-size: 0.9em;
+}
+
+.content {
+  color: #444;
+  line-height: 1.5;
+}
